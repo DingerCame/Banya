@@ -1,0 +1,10 @@
+/* Кнопки и текстовые ссылки-действия */
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--accent);color:#fff;font:700 1rem/1 "Manrope",sans-serif;padding:1rem 1.9rem;border-radius:999px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .18s,transform .18s,box-shadow .18s;box-shadow:0 14px 28px -20px rgba(109,34,176,.9)}
+.btn:hover{background:var(--accent-dark);transform:translateY(-1px);box-shadow:0 18px 30px -20px rgba(87,22,147,.95)}
+.btn:active{transform:none}
+.btn--small{padding:.6rem 1.15rem;font-size:.9rem;box-shadow:none}
+.btn--ghost{background:#fff;color:var(--head);border-color:var(--line);box-shadow:none}
+.btn--ghost:hover{background:var(--accent-soft);border-color:#DBC6F2;transform:translateY(-1px)}
+
+.link{background:none;border:0;padding:0;font:700 .97rem "Manrope",sans-serif;color:var(--head);cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:1.5px;text-underline-offset:5px;transition:color .16s,text-decoration-color .16s}
+.link:hover{color:var(--accent);text-decoration-color:var(--accent)}

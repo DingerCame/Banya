@@ -1,0 +1,16 @@
+/* Подвал: тёплая подложка, спокойная типографика */
+footer{background:var(--paper);border-top:1px solid var(--line-soft);color:var(--fg);padding:clamp(3.5rem,6vw,5rem) 0 3.5rem}
+.foot{display:grid;gap:2.5rem;grid-template-columns:1.4fr 1fr 1fr}
+footer h3{font-size:var(--step-2);margin-bottom:.7rem;color:var(--head)}
+footer p{margin:0 0 .45rem;color:var(--muted)}
+footer a{color:var(--head);text-decoration:none}
+footer a:hover{color:var(--accent);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.foot-logo{width:5rem;height:5rem;display:block;margin-bottom:1.1rem}
+
+/* Кнопка Telegram: сейчас без ссылки, оставлена как визуальный элемент */
+.tg{position:fixed;right:1.1rem;bottom:calc(env(safe-area-inset-bottom,0px) + 1.1rem);z-index:30;display:flex;align-items:center;gap:.55rem;background:var(--accent);color:#fff;font-weight:700;font-size:.95rem;padding:.8rem 1.15rem .8rem .95rem;border-radius:999px;box-shadow:0 16px 34px -16px rgba(87,22,147,.85);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .25s;cursor:default}
+.tg.show{opacity:1;transform:none}
+.tg svg{width:1.25rem;height:1.25rem;flex:none}
+
+/* Крупная марка внизу страницы */
+.brandline{margin-top:3.2rem;padding-top:2rem;border-top:1px solid var(--line-soft);font:600 clamp(2.4rem,9vw,6.5rem)/0.92 "Cormorant Garamond",Georgia,serif;letter-spacing:-.02em;color:rgba(74,14,108,.14);white-space:nowrap;overflow:hidden}

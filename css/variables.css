@@ -1,0 +1,45 @@
+/* Палитра и шкалы.
+   Основа — белый и светлая сирень, акцент — фиолетовый,
+   тёплый льняной тон и золотая волосяная линия отсылают к дереву и пару. */
+:root{
+  --bg:#FFFFFF;
+  --surface:#F7F2FB;
+  --paper:#FBF6F0;
+  --card:#FFFFFF;
+
+  --fg:#211130;
+  --muted:#6B5B79;
+  --line:#E9DFF3;
+  --line-soft:#F2EBF9;
+
+  --head:#4A0E6C;
+  --accent:#6D22B0;
+  --accent-dark:#571693;
+  --accent-soft:#F2E8FB;
+
+  --gold:#B0803A;
+  --gold-soft:#E9D6B4;
+
+  --plum:#4A0E6C;
+  --plum-dark:#2A063E;
+  --on-plum:#FBF7FF;
+
+  --shadow:0 30px 60px -42px rgba(74,14,108,.55);
+  --shadow-sm:0 16px 32px -26px rgba(74,14,108,.45);
+
+  --step--1:.875rem;
+  --step-0:1.0625rem;
+  --step-1:1.3rem;
+  --step-2:clamp(1.5rem,2.1vw,1.85rem);
+  --step-3:clamp(2.1rem,4vw,3.2rem);
+  --step-4:clamp(2.8rem,6vw,5rem);
+
+  --r-s:10px;
+  --r-m:16px;
+  --r-l:26px;
+  --wrap:74rem;
+
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}

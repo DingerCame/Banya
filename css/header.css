@@ -1,0 +1,16 @@
+/* Шапка: белая, с волосяной линией после прокрутки */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;color:var(--head);background:transparent;border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
+header.scrolled{background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom-color:var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4.75rem;position:relative}
+.logo{display:block;line-height:0;flex:none}
+.logo img{width:3.1rem;height:3.1rem;display:block}
+.right{display:flex;align-items:center;gap:.65rem}
+
+nav ul{display:flex;align-items:center;gap:1.35rem;list-style:none;margin:0;padding:0;font-size:.9rem;font-weight:600}
+nav a{text-decoration:none;color:var(--head);padding:.25rem 0;border-bottom:1px solid transparent;transition:border-color .16s,color .16s}
+nav a:hover{color:var(--accent);border-bottom-color:var(--gold)}
+nav a.btn{border:0;color:#fff}
+nav a.btn:hover{color:#fff}
+
+.burger{display:none;background:none;border:0;color:var(--head);font-size:1.7rem;line-height:1;cursor:pointer;padding:.2rem .4rem}
+.head-order{display:none}

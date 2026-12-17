@@ -1,0 +1,33 @@
+/* Первый экран: фото-баннер во всю ширину и светлая вуаль под фиолетовый текст */
+.hero{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;min-height:min(94vh,820px);margin-top:-4.75rem;padding:calc(4.75rem + 3.5rem) 0 4.5rem;background:#EFE6F9}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 52%;z-index:-2;animation:heroIn 1.6s cubic-bezier(.2,.7,.2,1) both}
+.hero-shade{position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(97deg,rgba(255,255,255,.94) 0%,rgba(255,255,255,.88) 24%,rgba(251,247,254,.52) 46%,rgba(251,247,254,.1) 70%,rgba(255,255,255,0) 100%),
+  linear-gradient(0deg,rgba(255,255,255,.8) 0%,rgba(255,255,255,0) 28%)}
+.hero-inner{position:relative;z-index:1;width:100%}
+.hero-copy{max-width:35rem}
+
+.hero-copy small{display:inline-flex;align-items:center;gap:.55rem;font:700 .92rem "Manrope",sans-serif;letter-spacing:.01em;color:var(--accent);background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;margin-bottom:1.5rem}
+.hero-copy small::before{content:"";width:.45rem;height:.45rem;border-radius:50%;background:var(--gold);flex:none}
+
+.hero h1{font-size:var(--step-4);max-width:12ch;color:var(--head)}
+.hero p{max-width:32rem;font-size:1.16rem;line-height:1.65;margin:1.3rem 0 1.9rem;color:var(--muted)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:.75rem}
+
+/* Одна строка-ориентир под кнопками: чем занимается проект */
+.hero-tags{margin:2rem 0 0;font-size:.92rem;line-height:1.5;color:var(--muted)}
+
+@keyframes heroIn{from{transform:scale(1.04);opacity:.55}to{transform:none;opacity:1}}
+
+.wisps span{position:absolute;bottom:-25%;width:260px;height:260px;border-radius:50%;background:radial-gradient(closest-side,rgba(140,70,200,.16),transparent);filter:blur(18px);animation:rise 16s ease-in infinite;z-index:0;pointer-events:none}
+.wisps span:nth-child(1){left:52%}
+.wisps span:nth-child(2){left:70%;animation-delay:-5s;width:320px;height:320px}
+.wisps span:nth-child(3){left:84%;animation-delay:-10s}
+@keyframes rise{0%{transform:translateY(0) scale(.8);opacity:0}20%{opacity:1}100%{transform:translateY(-130vh) scale(1.5);opacity:0}}
+
+/* Пар при входе и при заказе */
+.veil{position:fixed;inset:0;z-index:100;pointer-events:none;filter:blur(7px);
+  background:radial-gradient(60% 50% at 20% 60%,rgba(255,255,255,.96),transparent 70%),radial-gradient(60% 55% at 80% 35%,rgba(247,242,251,.96),transparent 70%),radial-gradient(70% 60% at 50% 95%,rgba(242,232,251,.96),transparent 70%),rgba(255,255,255,.65);
+  animation:clear 2.4s ease-out forwards}
+.veil--dlg{position:absolute;border-radius:22px;animation-duration:1.8s}
+@keyframes clear{0%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-8%) scale(1.2)}}

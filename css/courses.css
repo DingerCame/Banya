@@ -1,0 +1,10 @@
+/* Обучение: редакционные строки вместо карточек */
+.course{border-top:1px solid var(--line);padding:2.4rem 0;display:grid;grid-template-columns:.9fr 1.4fr;gap:2.5rem}
+.course:first-of-type{margin-top:2.2rem}
+.course h3{font-size:var(--step-2);color:var(--head);max-width:20ch}
+.course details{margin:.9rem 0 1.1rem}
+.course summary{cursor:pointer;font-weight:700;color:var(--accent);text-decoration:underline;text-decoration-color:var(--gold-soft);text-underline-offset:4px}
+.course summary:hover{color:var(--accent-dark)}
+.course details div{padding-top:.9rem}
+.course ul{padding-left:1.2rem}
+.lead-by{font-size:.94rem;color:var(--muted)}

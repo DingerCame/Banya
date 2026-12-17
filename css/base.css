@@ -1,0 +1,25 @@
+/* База: типографика, сетка, служебные элементы */
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 5rem);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 var(--step-0)/1.75 "Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:10}
+::selection{background:var(--accent-soft);color:var(--head)}
+
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;line-height:1.05;margin:0;font-weight:600;color:var(--head);letter-spacing:-.004em}
+p{margin:0 0 1rem}
+a{color:inherit}
+img{max-width:100%}
+strong,b{font-weight:700}
+
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 1.5rem}
+.muted{color:var(--muted)}
+[hidden]{display:none!important}
+
+/* Пропуск навигации с клавиатуры */
+.skip{position:absolute;left:-9999px;top:0;z-index:300;background:#fff;color:var(--head);padding:.8rem 1.2rem;border-radius:0 0 var(--r-s) 0;font-weight:700;box-shadow:var(--shadow-sm)}
+.skip:focus{left:0}
+
+/* Правило-разделитель между смысловыми блоками */
+.rule{height:1px;background:var(--line);border:0;margin:0}
